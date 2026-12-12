@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotelBooking</title>
+    <link rel="shortcut icon" href="./assets/images/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    <!-- side bar -->
+    <aside class="sidebar">
+
+        <div>
+
+            <img src="./assets/images/logo.svg" 
+            alt="MAISON SOLEI"
+            id="logo">
+            <button class="menuToggle" aria-label="Open menu">
+             ☰
+            </button>
+
+        </div>
+
+    
+    
+        <nav class="navigation">
+
+            <ul class="list">
+
+                <li> 
+                    <a href="yourStay.html" class="active">
+                    <img src="./assets/images/icon-bed.svg">
+                    <span>Your stay</span>
+                    <span class="badge">1</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="theHouse.html">
+                    <img src="./assets/images/icon-house.svg">
+                    <span>The house</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="aroundTown.html">
+                    <img src="./assets/images/icon-pin.svg">
+                    <span>Around town</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="breakfast.html">
+                    <img src="./assets/images/icon-breakfast-outline.svg">
+                    <span>Breakfast</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="messages.html">
+                    <img src="./assets/images/icon-mail.svg">
+                    <span>Messages</span>
+                    </a>
+                </li>
+
+            </ul>
+            
+        </nav>
+
+        <section class="weather">
+            <div>
+                <p class="place">TODAY IN CASSIS</p>
+                <p class="temperature">27°</p>
+                <p class="desc">Sunny · light breeze</p>
+                <img src="./assets/images/icon-weather.svg" alt="">
+            </div>
+        </section>
+
+        <footer> EST. 1987 <br><br>
+            MAISON SOLEI · 12 RUE DES OLIVIERS · CASSIS <br><br>
+            &copy; 2026 MAISON SOLEI
+        </footer>
+
+    </aside>
+
+    
+    <main>
+
+        <!-- header -->
+        <header>
+            
+            <div>
+                <p class="head">BOOKING · CONFIRMED</p> 
+                <h1>Bienvenue, <span class="nombre">Lucia.</span></h1>
+            </div>
+
+            <div class="buttons">
+                <button type="button">Print receipt</button>
+                <button type="button" id="calendarBtn">Add to calendar</button>
+            </div>
+
+        </header>
+
+        <!-- main content -->
+        <div class="stage">
+
+            <article class="ticketReceipt">
+
+                <div class="receiptHeader">
+
+                    <div>
+                        <p>RECEIPT</p>
+                        <H2>Your stay</H2>
+                    </div>
+                    
+                     <div class="receiptNo">
+                        <p>Nº MS-2026 <br> 0421 - AH</p>
+                    </div>
+
+                </div>
+
+                <div class="receiptDates">
+
+                    <div class="dateBlock">
+                        <p class="check">CHECK IN</p> 
+                        <p class="date">25 Apr</p> 
+                        <p class="time">Saturday - 15:00 </p> 
+                    </div>
+
+                    <div class="dateBlock">
+                        <p class="check">CHECK OUT</p> 
+                        <p class="date">29 Apr</p> 
+                        <p class="time">Wednesday - 11:00</p> 
+                    </div>
+
+                </div>
+
+                <div class="receiptPrices">
+
+                    <div class="pricesBlock">
+                        <p>Room · La Garrigue x 4 nights </p>
+                        <p class="price">€ 620.00</p>
+                    </div>
+
+                    <div class="pricesBlock">
+                        <p>Breakfast x 2 guests</p>
+                        <p class="price">€ 96.00</p>
+                    </div>
+
+                    <div class="pricesBlock">
+                        <p>Tourist Tax</p>
+                        <p class="price">€ 14.00</p>
+                    </div>
+
+                </div>
+
+                <div class="receiptTotal">
+
+                    <div class="totalLeft">
+                        <p class="paid">TOTAL PAID</p>
+                        <p>PAID · WISE · GBP</p>
+                    </div>
+                    
+                    <div class="totalRight">
+                        <p>€ 730.40</p>
+                        <img src="./assets/images/icon-barcode.svg">
+                    </div>
+                    
+                </div>
+
+             </article>
+
+             <article class="welcomeCard">
+
+                <div class="welcomeHeader">
+                    <p>WELCOME CARD</p>
+                    <img src="./assets/images/icon-sun.svg">
+                </div>
+
+                <div class="welcome">
+                    <p class="note">A note from your host,</p>
+                    <h2>Margaux.</h2>
+                    <p class="welcomeDesc">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.</p>
+                </div>
+
+                <div class="welcomeBottom">
+                    <p class="room">ROOM</p>
+                    <p>La Garrigue</p>
+                </div>
+
+             </article>
+
+        </div>
+
+
+        <div class="hover">
+            <img src="./assets/images/icon-sparkle.svg">
+            <p>HOVER TO FAN</p>
+            <img src="./assets/images/icon-sparkle.svg">
+        </div>
+
+        
+
+
+        <!-- bottom cards -->
+        <div class="cards">
+            <section class="arrival">
+
+                <div class="arrivalHeader">
+                    <img src="./assets/images/icon-key.svg">
+
+                    <div class="arrivalText">
+                        <p>ARRIVAL</p>
+                        <p class="number">01</p>
+                    </div>
+
+                </div>
+                
+                <div class="titulo">
+                    <h1>Check-in from 15:00</h1>
+                    <p class="subtitulo">Sat, 25 April</p>
+                    <p class="description">Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.</p>
+                </div>
+
+            </section>
+
+
+            <section class="wifi">
+
+                <div class="wifiHeader">
+                    <img src="./assets/images/icon-wifi.svg">
+
+                    <div class="wifiText">
+                        <p>WIFI</p>
+                        <p class="number">02</p>
+                    </div>
+                </div>
+
+                <div class="titulo">
+                    <h1>Le Soleil · Guest</h1>
+                    <p class="subtitulo">Password below</p>
+                </div>
+
+                <div class="connection">
+                    <p class="network">NETWORK <span>Le Solei · Guest</span></p>
+                    <div class="passwordBlock">
+                        <p class="networktwo">PASSWORD 
+                            <span class="passwordValue">
+                                <span id="password">soleil-2026</span>
+                                <button id="copyBtn" type="button">COPY</button>
+                            </span> 
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="breakfast">
+
+                <div class="breakfastHeader">
+                    <img src="./assets/images/icon-breakfast.svg">
+
+                    <div class="breakfastText">
+                        <p>BREAKFAST</p>
+                        <p class="number">03</p>
+                    </div>
+                </div>
+
+                <div class="titulo">
+                    <h1>Served 8 - 10:30</h1>
+                    <p class="subtitulo">On the terrace</p>
+                    <p class="description">Fresh figs. Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before</p>
+                </div>
+
+            </section>
+
+        </div>
+        
+    </main>
+
+    
+    <script src="./responsive.js"></script>
+
+</body>
+</html>

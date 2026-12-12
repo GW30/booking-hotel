@@ -1,0 +1,1003 @@
+/* DM Sans */
+@font-face {
+    font-family: 'DM Sans';
+    src: url('./assets/fonts/dm-sans/DMSans-VariableFont_opsz\,wght.ttf') format('truetype');
+    font-weight: 400, 500, 600;
+    font-style: normal;
+}
+
+/* Fraunces */
+@font-face {
+    font-family: 'Fraunces';
+    src: url('./assets/fonts/fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fraunces';
+    src: url('./assets/fonts/fraunces/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+/*Mono*/
+@font-face {
+    font-family: 'DM Mono';
+    src: url(./assets/fonts/dm-mono/DMMono-Regular.ttf);
+    font-weight: 400, 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family:'DM Mono';
+    src: url(./assets/fonts/dm-mono/DMMono-Medium.ttf);
+    font-weight: 400, 500;
+    font-style: normal;
+}
+
+body{
+    background-color: #faf6f0;
+    font-size: 14px;
+    font-family: DM Sans;
+}
+
+
+/* sidebar */
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 280px;
+    height: 100vh;
+    color: #302922;
+    border-right: 1.5px solid;
+    border-color: #b8b8b89f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#logo {
+    display: block;
+    padding: 20px 10px;
+}
+
+
+.sidebar > div:first-child {
+    border-bottom: 1.5px solid #b8b8b89f;
+    margin: 0 20px;
+}
+
+
+.sidebar > footer {
+    border-top: 1.5px solid #b8b8b89f;
+    padding-top: 20px;
+}
+
+
+.navigation{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: DM Sans;
+    flex: 1;
+    padding-top: 10px;
+}
+
+
+.list{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    justify-content: center;
+    padding: 0 10px;
+    margin: 0; 
+}
+
+
+.list li{
+    width: 100%;
+    padding: 0;
+}
+
+
+
+.list li a {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 12px;
+    box-sizing: border-box; 
+    padding: 9px 12px;
+    text-decoration: none;
+    color: #302922;
+    border-radius: 8px;
+    transition: background-color 0.3s ease,color 0.3s ease;
+}
+
+
+
+
+.list li a.active {
+    background:  rgba(255, 255, 255, 0.95);
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+}
+
+
+.list li a:hover:not(.active) {
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+
+.list img{
+    width: 20px;
+    height: 20px;
+}
+
+
+.badge {
+  margin-left: auto;          
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #c8401e;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+}
+
+
+.weather {
+    background-color: hsl(44, 84%, 75%);
+    color: hsl(33, 17%, 41%);;
+    position: relative;
+    padding: 15px;
+    margin: 0 20px 20px; 
+    min-height: 85px;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: 12px;
+}   
+
+
+.weather p{
+    margin: 0;
+}
+
+
+.place{
+    font-family: DM Mono;
+    font-size: 10px;
+    letter-spacing: 0.06em
+}
+
+
+.temperature{
+    font-family: Fraunces;
+    font-size: 30px;
+    color: black;
+}
+
+
+.desc{
+    font-family: DM Mono;
+    font-size: 12px;
+    letter-spacing: 0.04em
+}
+
+
+.weather img{
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 65px;
+    height: 65px;
+}
+
+
+footer{
+    font-size: 10px;
+    font-family: DM mono;
+    margin: 0 30px 25px;
+    color: hsl(33, 17%, 41%);
+    letter-spacing: 0.06em;
+}
+
+
+/* main */
+main{
+    margin-left: 280px;
+    padding: 10px 40px 40px;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: Fraunces;
+    margin-bottom: 32px;
+}
+
+
+.head{
+    font-size: 12px;
+    font-family: DM mono;
+    color: hsl(33, 17%, 41%);
+    letter-spacing: 0.10em
+}
+
+
+header h1{
+    margin: 0;
+    font-size: 35px;
+}
+
+
+.nombre{
+    color: hsl(15, 69%, 37%);
+    font-family: Fraunces;
+    font-style: italic;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+header button {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    padding: 8px 16px;
+    border: 1px solid #d9d4cc;
+    background: transparent;
+    color: #302922;
+    cursor: pointer;
+    border-radius: 999px;
+}
+
+
+header button:last-child {
+    background: #302922;
+    color: #faf6f0;
+    border-color: #302922;
+}
+
+
+.stage{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+}
+
+
+.ticketReceipt{
+    width: 450px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    border-radius: 15px;
+    box-shadow: 
+        0 0 0 1px rgba(48, 41, 34, 0.06),
+        0 2px 4px rgba(48, 41, 34, 0.04),
+        0 18px 40px rgba(48, 41, 34, 0.12);
+    padding: 20px 24px;
+    margin-right: 30px;
+    background: #fffdfa;
+    transform: rotate(-4deg);
+    transform-origin: bottom center;
+}
+
+
+.receiptHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #d9d4cc;
+}
+
+
+.receiptHeader p{
+    font-family: DM Mono;
+    font-size: 9px;
+    color: hsl(33, 17%, 41%);
+}
+
+
+.receiptHeader h2{
+    font-family: Fraunces;
+}
+
+
+.receiptNo {
+    margin: 0;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    color: hsl(33, 17%, 41%);
+}
+
+
+.receiptDates{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.dateBlock{
+    flex: 1;
+    text-align: center;
+    padding: 16px 0;
+}
+
+
+.dateBlock p{
+    margin: 5px;
+}
+
+
+.check{
+    font-family: DM Mono;
+    font-size: 9px;
+    color: hsl(33, 17%, 41%);
+    letter-spacing: 0.06em;
+}
+
+
+.date{
+    font-family: Fraunces;
+    font-size: 30px;
+}
+
+
+.time{
+    font-family: DM Sans;
+    font-size: 12px;
+    color: hsl(33, 17%, 41%);
+}
+
+
+.receiptPrices{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 12px 0;
+    font-family: DM Sans;
+    border-top: 1px solid #b8b8b89f;
+    border-bottom: 1px solid black;
+}
+
+
+.pricesBlock{
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    gap: 50px;
+}
+
+
+.pricesBlock:nth-child(1) { color: #302922; }
+.pricesBlock:nth-child(2) { color: hsl(33, 17%, 41%); }
+.pricesBlock:nth-child(3) { color: hsl(33, 12%, 55%); } 
+
+
+.pricesBlock p{
+    margin: 4px 0;
+}
+
+
+.price{
+    font-family: DM Mono;
+}
+
+
+.receiptTotal{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 10px;
+}
+
+
+.totalRight img{
+    display: block;
+    width: 90px;
+    height: auto;
+    margin-left: auto;
+}
+
+
+.totalRight p{
+    font-size: 20px;
+    font-family: Fraunces;
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+
+.totalLeft{
+    display: flex;
+    flex-direction: column;
+    font-size: 10px;
+    gap: 30px;
+    font-family: DM Mono;
+    color: hsl(33, 17%, 41%);
+}
+
+
+.totalLeft p{
+    margin: 5px;
+}
+
+
+.paid{
+    font-size: 12px;
+}
+
+
+.welcomeCard{
+    width: 450px;
+    border: none;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(160deg, #d9652b 0%, #a63d1a 100%);
+    box-shadow: 0 20px 40px rgba(166, 61, 26, 0.3);
+    border-radius: 15px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    margin-left: -50px;
+    transform: rotate(4deg);
+}
+
+
+.welcomeHeader{
+    border-top: 1px dashed rgba(255, 255, 255, 0.35);
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+}
+
+
+.welcomeHeader p{
+    margin: 0;
+    font-size: 9px;
+    font-family: DM Mono;
+    color: rgba(255, 255, 255, 0.75);
+    letter-spacing: 0.08em;
+}
+
+
+.welcomeHeader img{
+    padding-top: 5px;
+}
+
+
+.welcome{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    font-family: Fraunces, serif;
+    font-size: 18px;
+    padding-top: 20px;
+    color: whitesmoke;
+    font-style: italic;
+}
+
+
+.note{
+    margin: 0;
+    color: hsl(42, 83%, 58%);
+}
+
+
+.welcome h2{
+    font-size: 34px;
+    margin: 6px 0 16px;
+}
+
+
+.welcomeDesc{
+    font-size: 15px;
+    font-family: DM Sans;
+    color: whitesmoke;
+    font-style: normal;
+    font-weight: 300;
+}
+
+
+.welcomeBottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 8px;
+    font-size: 18px;
+    font-family: Fraunces;
+    color: rgb(210, 210, 210);
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+
+.welcomeBottom p{
+    margin: 0;
+}
+
+
+.welcomeBottom p:last-child {
+    margin-top: 4px;
+    font-family: Fraunces, serif;
+    font-size: 20px;
+    color: #fff;
+}
+
+
+.room{
+    font-family: DM Mono;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+}
+
+
+.hover{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+
+.hover p{
+    font-size: 10px;
+    font-family: DM Mono;
+    color: hsl(33, 17%, 41%);
+    padding: 8px;
+    letter-spacing: 0.06em;
+}
+
+
+/* bottom main */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 350px));
+    align-items: stretch;
+    justify-content: center;
+    gap: 24px;
+}
+
+
+.arrival{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 0;
+    padding-top: 24px;
+    border: 1px solid #b8b8b89f;
+    box-sizing: border-box;
+    padding: 16px;
+    border-radius: 8px;
+    font-family: DM Mono;
+    letter-spacing: 0.06em;
+    font-size: 12px;
+    word-spacing: 0.02em;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+
+.arrival img{
+    background-color: hsl(15, 69%, 37%);
+    box-sizing: border-box;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.arrivalHeader{
+    display: flex;
+    align-items: center;
+    color: hsl(15, 69%, 37%);
+}
+
+
+.number{
+    display: flex;
+    font-family: Fraunces;
+    font-size: 20px;
+    margin-right: 0;
+}
+
+
+.arrivalText{
+    display: flex;
+    align-items: center;
+    font-family: DM Mono;
+    font-size: 11px;
+    gap: 190px;
+    letter-spacing: 0.10em;
+}
+
+
+.arrivalText p{
+    margin: 0;
+}
+
+
+.titulo{
+    color: black;
+    font-family: Fraunces;
+    letter-spacing: -0.06em;
+    margin: 0;
+}
+
+
+.subtitulo{
+    color: hsl(33, 17%, 41%);
+    font-family: DM Mono;
+    font-size: 12px;
+}
+
+
+.description{
+    color: hsl(33, 17%, 41%);
+    font-family: DM Sans;
+    padding-top: 10px;
+    max-width: 40ch;
+    letter-spacing: 0.03em;
+}
+
+
+.wifi{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 0;
+    padding-top: 24px;
+    border: 1px solid #b8b8b89f;
+    box-sizing: border-box;
+    padding: 16px;
+    border-radius: 8px;
+    font-family: DM Mono;
+    letter-spacing: 0.06em;
+    font-size: 12px;
+    word-spacing: 0.02em;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+
+.wifi img{
+    background-color: hsl(230, 49%, 56%);
+    box-sizing: border-box;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.wifiHeader{
+    display: flex;
+    align-items: center;
+    color: hsl(230, 49%, 56%);
+}
+
+
+.wifiText{
+    display: flex;
+    align-items: center;
+    font-family: DM Mono;
+    font-size: 11px;
+    gap: 210px;
+    letter-spacing: 0.10em;
+}
+
+
+.wifiText p{
+    margin: 0;
+}
+
+
+.network{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgba(211, 211, 211, 0.353);
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 8px;
+    color: hsl(33, 17%, 41%);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+} 
+
+
+.network span{
+    color: black;
+    word-spacing: 0;
+    letter-spacing: 0;
+    font-family: arial;
+}
+
+
+.connection button{
+    padding-right: 5px;
+    padding-left: 5px;
+    border-radius: 4px;
+    border: 1px solid #b8b8b89f;
+    color: hsl(33, 17%, 41%);
+    font-size: 10px;
+    font-family: DM Mono;
+}
+
+
+.networktwo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgba(211, 211, 211, 0.353);
+    box-sizing: border-box;
+    border-radius: 8px;
+    margin: 5px;
+    padding: 8px;
+    color: hsl(33, 17%, 41%);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+} 
+
+
+.networktwo span{
+    color: black;
+    word-spacing: 0;
+    letter-spacing: 0;
+    font-family: arial;
+}
+
+
+.passwordValue{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.breakfast{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 0;
+    padding-top: 24px;
+    border: 1px solid #b8b8b89f;
+    box-sizing: border-box;
+    padding: 16px;
+    border-radius: 8px;
+    font-family: DM Mono;
+    letter-spacing: 0.06em;
+    font-size: 12px;
+    word-spacing: 0.02em;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+
+.breakfast img{
+    background-color: hsl(340, 48%, 52%);
+    box-sizing: border-box;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.breakfastHeader{
+    display: flex;
+    align-items: center;
+    color: hsl(340, 48%, 52%);
+}
+
+
+.breakfastText{
+    display: flex;
+    align-items: center;
+    font-family: DM Mono;
+    font-size: 11px;
+    gap: 170px;
+    letter-spacing: 0.10em;
+}
+
+
+.breakfastText p{
+    margin: 0;
+}
+
+
+.menuToggle {
+    display: none;
+}
+
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 700px) {
+
+    /* SIDEBAR */
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid #b8b8b89f;
+        background-color: #faf6f0;
+    }
+
+    .menuToggle {
+        display: block;
+        border: 1px solid #d9d4cc;
+        padding: 5px;
+    }
+
+    .navigation,
+    .weather,
+    .sidebar footer {
+        display: none;
+    }
+
+    /* MENÚ ABIERTO A PANTALLA COMPLETA */
+
+    .sidebar.menu-open {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        z-index: 1000;
+        background-color: #faf6f0;
+        border: none;
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+    }
+
+
+    .sidebar > div:first-child {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 20px; 
+    }
+
+
+    .menu-open .navigation {
+        display: flex;
+        flex: 1;
+        padding-top: 30px;
+    }
+
+
+    .menu-open .list {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+
+    .menu-open .weather {
+        display: block;
+    }
+
+    
+    .menu-open footer {
+        display: block;
+        margin: 20px 30px;
+        padding-top: 20px;
+    }
+
+
+     /* Ocultar temperatura inicialmente */
+    .weather {
+        display: none;
+    }
+
+    /* Mostrarla al abrir el menú */
+    .menu-open .weather {
+        display: block;
+        margin: 15px 20px 20px;
+        width: auto;
+    }
+
+
+    /* MAIN */
+
+    main {
+        margin-left: 0;
+        padding: 20px 16px;
+    }
+
+
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .buttons {
+        width: 100%;
+        margin-top: 0;
+        gap: 10px;
+    }
+
+    header button {
+        flex: 1;
+    }
+
+
+    /* STAGE */
+
+    .stage {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .welcomeCard {
+    order: 1;
+    width: 82%;
+    max-width: 330px;
+    margin: 0;
+    box-sizing: border-box;
+    }
+
+
+    .welcomeBottom {
+    margin-top: 40px;
+    }
+
+
+    .ticketReceipt {
+        order: 2;
+        width: 88%;
+        max-width: 360px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    /* CARDS */
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        width: 100%;
+    }
+
+    .arrival,
+    .wifi,
+    .breakfast {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .arrivalText,
+    .wifiText,
+    .breakfastText {
+        flex: 1;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .description {
+        max-width: 100%;
+    }
+
+}
